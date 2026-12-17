@@ -1,20 +1,20 @@
-# Alison McGregor
+# SF Bay Area Tech Entrepreneur
 
 **AI in Education | Program Design | Partnerships | Research**
 
 
-[ResearchGate](https://www.researchgate.net/profile/Alison-Mcgregor-7) · [Google Scholar](https://scholar.google.com/citations?user=gEj7nUsAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-4060-6715) · [Victoria University](https://www.vu.edu.au/contact-us/alison-mcgregor)
+ResearchGate · [Google Scholar](https://scholar.google.com/citations?user=gEj7nUsAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-4060-6715) · Victoria University
 
 ---
 
 ## Summary
 
-Alison McGregor is an international academic researcher and practitioner whose work integrates theoretical inquiry with applied educational praxis.
+The SF Bay Area Tech Entrepreneur is an international academic researcher and practitioner whose work integrates theoretical inquiry with applied educational praxis.
 
 ## Selected Achievements
 
 - Formed **BALRS** (Bay Area AI LEGO Robot Specialists), an international network of AI and robotics researchers and teachers: [BALRS on LinkedIn](https://www.linkedin.com/company/balrs-bay-area-ai-lego-robot-specialists/)
-- Designed the **"AI Our Way"** school-university-industry partnership program, the **McGregor Model of AI-Ed Pedagogy**, and *AI Education Curriculum: School Implementation Framework*, all from a four-cycle action research study.
+- Designed the **"AI Our Way"** school-university-industry partnership program, the **Founder Model of AI-Ed Pedagogy**, and *AI Education Curriculum: School Implementation Framework*, all from a four-cycle action research study.
 - Founded the **MW-AI Robotics Club**: within one year, 15 students with no prior programming experience competed in their first FIRST LEGO League tournament.
 - Member of the CSIRO-funded **TRAIN** (Teachers' Rights and AI Network) research team; completed CSIRO's ON Prime 14 program (2023).
 - Critical friend and advisor for design and development of Victoria University Generative AI Learning Module for Undergraduate and Postgraduate courses.
@@ -46,13 +46,13 @@ Junior and middle science and VCE Chemistry; student outcomes featured in the He
 
 ## Publications and Presentations
 
-MCGREGOR, A., & Xu, M. (2026). Juxtaposing the application of AI and Gaming Technology in schools. Zenodo. Research and Development in Higher Education: 2023 (HERDSA, 2023), Brisbane Convention & Exhibition Centre in Brisbane, Queensland, Australia. https://doi.org/10.5281/zenodo.23461979
+Founder, & Xu, M. (2026). Juxtaposing the application of AI and Gaming Technology in schools. Zenodo. Research and Development in Higher Education: 2023 (HERDSA, 2023), Brisbane Convention & Exhibition Centre in Brisbane, Queensland, Australia. https://doi.org/10.5281/zenodo.23461979
 
-MCGREGOR, A. (2026). The roles of Mathematics and Science within interdisciplinary STEM classroom settings. https://doi.org/10.5281/zenodo.23408427
+Founder. (2026). The roles of Mathematics and Science within interdisciplinary STEM classroom settings. https://doi.org/10.5281/zenodo.23408427
 
-MCGREGOR, A. (2026, October 16). AIEdTechism. Revolutionising and Characterising a New Learning Theory in the Age of AI-Ed. Zenodo. The Twentieth International Conference on Technology, Knowledge, and Society., Universitat Politècnica de València, Valencia, Spain (+ Online). https://doi.org/10.5281/zenodo.23408156
+Founder. (2026, October 16). AIEdTechism. Revolutionising and Characterising a New Learning Theory in the Age of AI-Ed. Zenodo. The Twentieth International Conference on Technology, Knowledge, and Society., Universitat Politècnica de València, Valencia, Spain (+ Online). https://doi.org/10.5281/zenodo.23408156
 
-MCGREGOR, A. (2026). MIT ranks Australia world number 1 for Cyber Security whilst Victorian Academic calls for heightened safeguarding, digital privacy and a pause on further Digital Twin Victoria (DTV) development. https://doi.org/10.5281/zenodo.23458967
+Founder. (2026). MIT ranks Australia world number 1 for Cyber Security whilst Victorian Academic calls for heightened safeguarding, digital privacy and a pause on further Digital Twin Victoria (DTV) development. https://doi.org/10.5281/zenodo.23458967
 
 Earlier work:
 
