@@ -36,3 +36,7 @@ Four-cycle action research teaching AI and machine learning to Years 7-10 throug
 **Secondary Science and Chemistry Teacher**, Victoria, Australia
 Junior and middle science and VCE Chemistry; student outcomes featured in the Herald Sun (2012, 2013).
 
+
+## Confidential Enquiry
+
+[Send a confidential enquiry](https://aiourway.github.io/AIourway/#enquiry)
