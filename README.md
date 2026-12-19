@@ -22,20 +22,6 @@ The SF Bay Area Tech Entrepreneur is an international academic researcher and pr
 - Co-Secretary of a higher-degree research student conference committee.
 - Sub-editor and chapter author, *Doing Doctoral Research: Narratives of Practice* (Brill | Sense).
 
-## Experience
-
-**Science Teacher, Grade Level Lead, Robotics Club Founder**, Making Waves Academy, Richmond, CA
-Chemistry- and biology-focused science through lab work and project-based learning, integrating programming, AI and digital tools; lead the grade-level team.
-
-**Lecturer, Unit Convenor and Learning Designer**, Victoria University, Melbourne
-Taught Bachelor of Education and Master of Teaching units (STEM, Science Curriculum, ICT, Primary Mathematics). Unit Convenor and Co-Learning Space Designer (ETP5003, ETP5004); Key Academic and Co-Learning Designer of EED6111.
-
-**Doctoral Researcher, AI Education and STEM Pedagogy**, Victoria University
-Four-cycle action research teaching AI and machine learning to Years 7-10 through a voluntary girls-only STEM club. Reflexive thematic analysis with Actor-Network Theory and critical cultural feminist lenses. Taught with Nvidia Jetson Nanobots, a humanoid robot (iPal), robotic arms, Machine Learning for Kids, Python and TensorFlow. Oral defense passed; Towards Submission milestone rated Achieved (July 2025).
-
-**Secondary Science and Chemistry Teacher**, Victoria, Australia
-Junior and middle science and VCE Chemistry; student outcomes featured in the Herald Sun (2012, 2013).
-
 
 ## Confidential Enquiry
 
