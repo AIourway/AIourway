@@ -1,4 +1,3 @@
-Alison McGregor
 # SF Bay Area Tech Entrepreneur
 
 **AI in Education | Program Design | Partnerships | Research**
