@@ -14,7 +14,7 @@ The SF Bay Area Tech Entrepreneur is an international academic researcher and pr
 ## Selected Achievements
 
 - Formed BALRS (Bay Area AI LEGO Robot Specialists), an international network of AI and robotics researchers and teachers: [BALRS on LinkedIn](https://www.linkedin.com/company/balrs-bay-area-ai-lego-robot-specialists/)
-- Designed, Trained & Built AI ML model: [AI My Way Hearing Aid Text Recogniser](https://aiouway.github.io/ai-my-way-text-recogniser/)
+- Designed, Trained & Built AI ML model: [AI My Way Hearing Aid Text Recogniser](https://aiouway.github.io/ai-my-way-text-recogniser)
 - Founded [Afterown](https://aiourway.github.io/Afterown/)
 - Founded [Brunswick Pond](https://brunswick-pond.printify.me/products)
 - Created [Brunswick Pond's Best Pick Guide for curious families and science classrooms](https://aiourway.github.io/brunswick-ponds-best-finds) 
