@@ -3,7 +3,7 @@
 **AI in Education | Program Design | Partnerships | Research**
 
 
-ResearchGate - Victoria University
+[Research Profile](https://orcid.org/0000-0002-4060-6715)
 
 ---
 
