@@ -24,7 +24,7 @@ The SF Bay Area Tech Entrepreneur is an international academic researcher and pr
 - Critical friend and advisor for design and development of Victoria University Generative AI Learning Module for Undergraduate and Postgraduate courses.
 - Chair of the Early Childhood Development section, Action Group for Equality, Inclusion, Gender and Diversity in Research (AGEIGD) committee.
 
-- McGregor, A. (2026). *MIT ranks Australia world number 1 for cyber security: [Rest of title]* [Digital Twin Victoria]. Zenodo. https://doi.org/10.5281/zenodo.23458967
+- McGregor, A. (2026). *MIT ranks Australia world number 1 for cyber security.* [Digital Twin Victoria]. Zenodo. https://doi.org/10.5281/zenodo.23458967
 - McGregor, A. (2026). *The roles of mathematics and science within interdisciplinary STEM classroom settings*. Zenodo. https://doi.org/10.5281/zenodo.23408427
 - McGregor, A. (2024, March 7-8). *AIEdTechism* [Paper presentation]. Twentieth International Conference on Technology, Knowledge, and Society, Polytechnic University of Valencia, Valencia, Spain. Zenodo. https://doi.org/10.5281/zenodo.23408156
 - McGregor, A., & Xu. (2023, July 5-7). *Juxtaposing the application of AI and gaming technology in schools* [Paper presentation]. HERDSA 2023 Annual Conference, Brisbane, Australia. Zenodo. https://doi.org/10.5281/zenodo.23461979
