@@ -16,7 +16,7 @@ The SF Bay Area Tech Entrepreneur is an international academic researcher and pr
 - Formed BALRS (Bay Area AI LEGO Robot Specialists), an international network of AI and robotics researchers and teachers: [BALRS on LinkedIn](https://www.linkedin.com/company/balrs-bay-area-ai-lego-robot-specialists/)
 - Founded [Afterown](https://aiourway.github.io/Afterown/)
 - Founded [Brunswick Pond](https://brunswick-pond.printify.me/products)
-- Created [Brunswick Pond's Best Pick Guide for curious families and science classrooms (https://aiourway.github.io/brunswick-ponds-best-finds) 
+- Created [Brunswick Pond's Best Pick Guide for curious families and science classrooms](https://aiourway.github.io/brunswick-ponds-best-finds) 
 - Designed the **"AI Our Way"** school-university-industry partnership program, the **Founder Model of AI-Ed Pedagogy**, and *AI Education Curriculum: School Implementation Framework*, all from a four-cycle action research study.
 - Founded the **MW-AI Robotics Club**: within one year, 15 students with no prior programming experience competed in their first FIRST LEGO League tournament.
 - Member of the CSIRO-funded **TRAIN** (Teachers' Rights and AI Network) research team; completed CSIRO's ON Prime 14 program (2023).
